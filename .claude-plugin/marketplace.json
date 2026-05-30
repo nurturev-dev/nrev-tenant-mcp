@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "nrev-tenant",
+  "description": "NurtureV tenant-switching plugin for Claude Code",
+  "owner": {
+    "name": "NurtureV"
+  },
+  "plugins": [
+    {
+      "name": "nrev-tenant",
+      "description": "Switch the active nRev tenant for a user. Single tool, no state. Companion to nrev-wf-mcp.",
+      "source": "./plugins/nrev-tenant",
+      "category": "productivity",
+      "keywords": ["nrev", "tenant", "umws", "mcp"],
+      "version": "0.1.0"
+    }
+  ]
+}

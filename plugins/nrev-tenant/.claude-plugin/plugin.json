@@ -1,0 +1,11 @@
+{
+  "name": "nrev-tenant",
+  "version": "0.1.0",
+  "description": "Switch the active nRev tenant for a user — single tool, no state. Auth via per-call user-level JWT. Companion to nrev-wf-mcp.",
+  "author": {
+    "name": "NurtureV"
+  },
+  "homepage": "https://github.com/nurturev-dev/nrev-tenant-mcp",
+  "license": "Apache-2.0",
+  "keywords": ["nrev", "tenant", "umws", "mcp"]
+}
